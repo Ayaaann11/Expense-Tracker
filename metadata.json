@@ -1,0 +1,6 @@
+{
+  "name": "Python Expense Tracker Playground",
+  "description": "An interactive terminal emulator and Python IDE to write, run, and learn about the console-based Expense Tracker. Verified with loops, lists, and dict constraints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
